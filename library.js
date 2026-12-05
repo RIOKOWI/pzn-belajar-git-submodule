@@ -5,3 +5,7 @@ function sayHello(name) {
 function resBob(){
     return "#maafinresbob"
 }
+
+function tambah(a, b){
+    return a + b;
+}
