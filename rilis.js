@@ -1,0 +1,3 @@
+function rilis(){
+    return true;
+}
